@@ -163,5 +163,4 @@ python -m ruff check src tests
 
 ## 许可证
 
-仓库所有者尚未确定最终开源许可证。在公开发布前应补充 `LICENSE` 文件并按
-实际情况更新 `pyproject.toml`。
+本项目使用 [MIT License](LICENSE)。
