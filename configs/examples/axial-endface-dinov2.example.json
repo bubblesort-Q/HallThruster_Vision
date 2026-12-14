@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "name": "axial-endface-dinov2",
+  "sample_source": null,
+  "view": {
+    "mode": "axial_endface"
+  },
+  "roi": {
+    "mode": "absolute",
+    "x": 1536,
+    "y": 1024,
+    "width": 1536,
+    "height": 1536,
+    "source_size": [
+      5472,
+      3648
+    ],
+    "require_source_size": true,
+    "resize_mode": "stretch",
+    "interpolation": "area",
+    "pad_value": 0
+  },
+  "model": {
+    "kind": "dinov2",
+    "checkpoint": "${HALLVISION_DINOV2_CHECKPOINT}",
+    "input_size": 518,
+    "device": "auto",
+    "ring_threshold": 0.5,
+    "facula_threshold": 0.45,
+    "repo_path": "${HALLVISION_DINOV2_REPO}",
+    "pretrain_path": "${HALLVISION_DINOV2_PRETRAIN}"
+  },
+  "features": {
+    "ring_component_min_area": 32,
+    "facula_component_min_area": 20,
+    "morph_open_kernel": 3
+  },
+  "diagnosis": {
+    "enabled": true,
+    "off_mean_intensity": 5.0,
+    "min_ring_area_ratio": 0.02,
+    "min_ring_confidence": 0.2,
+    "reference_profile": null,
+    "z_attention": 4.0,
+    "reference_features": [
+      "ring_area_ratio",
+      "ring_ellipse_major_px",
+      "ring_ellipse_minor_px",
+      "ring_width_px",
+      "ring_mean_intensity",
+      "ring_p99_intensity",
+      "facula_count",
+      "facula_area_ratio"
+    ]
+  },
+  "runtime": {
+    "frame_stride": 1,
+    "max_frames": null,
+    "preview_video": true,
+    "preview_scale": 0.25,
+    "preview_every": 50,
+    "mask_every": 50,
+    "display": false,
+    "output_fps": null
+  }
+}

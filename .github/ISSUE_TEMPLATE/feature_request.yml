@@ -1,0 +1,35 @@
+name: Feature request
+description: Propose a capability or architecture change
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What engineering or scientific problem should be solved?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Input / acquisition
+        - ROI / preprocessing
+        - Segmentation model
+        - Features / diagnosis
+        - Visualization / output
+        - Jetson deployment
+        - Documentation / testing
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed design
+  - type: textarea
+    id: data
+    attributes:
+      label: Data and validation requirements
+      description: Describe labels, calibration, held-out sets, and acceptance metrics.

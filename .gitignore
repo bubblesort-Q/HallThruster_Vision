@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments
+.venv/
+.venv-*/
+env/
+
+# Local configuration
+.env
+
+# Data, model binaries, experiment outputs
+data/raw/
+data/processed/
+models/checkpoints/
+models/pretrained/
+models/upstream/
+models/engines/
+models/test1_plume/
+refs/
+runs/
+outputs/
+
+# Native and exported artifacts
+*.engine
+*.plan
+*.onnx
+*.pth
+*.pt
+*.ckpt
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
